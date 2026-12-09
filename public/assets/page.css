@@ -123,9 +123,21 @@ html:root{--p-bg:#fff;--p-surface:#eaf4f0;--p-ink:#1f2b27;--p-muted:#56635e;--p-
   color: color-mix(in oklab, var(--p-muted) 60%, transparent);
 }
 .pkg__price {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-3);
   margin: 0 0 var(--s-4);
-  font: 500 var(--t-lead)/1.3 var(--font-display);
+}
+.pkg__price-now {
+  font: 500 var(--t-h3)/1.2 var(--font-display);
+  letter-spacing: -0.01em;
   color: var(--p-ink);
+  font-variant-numeric: tabular-nums;
+}
+.pkg__price-was {
+  font: 400 var(--t-small)/1.4 var(--font-text);
+  color: var(--p-muted);
+  font-variant-numeric: tabular-nums;
 }
 .pkg__cta { margin-top: auto; align-self: flex-start; }
 .pkg__note {
@@ -189,6 +201,15 @@ html:root{--p-bg:#fff;--p-surface:#eaf4f0;--p-ink:#1f2b27;--p-muted:#56635e;--p-
   display: inline-block;
   margin-right: var(--s-3);
   font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.bank-card__note {
+  margin: var(--s-4) 0 0;
+  padding-top: var(--s-4);
+  border-top: 1px solid color-mix(in oklab, var(--p-ink) 10%, transparent);
+  font-size: var(--t-small);
+  line-height: 1.5;
+  color: var(--p-muted);
   font-variant-numeric: tabular-nums;
 }
 .bank-card__copy {

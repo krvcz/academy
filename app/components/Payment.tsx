@@ -89,6 +89,7 @@ export function Payment() {
                   <dd>{payment.bank.titleTemplate}</dd>
                 </div>
               </dl>
+              <p className="bank-card__note">{payment.prices}</p>
             </div>
           </div>
         </div>

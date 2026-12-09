@@ -40,7 +40,13 @@ export function Packages() {
                   );
                 })}
               </ul>
-              <p className="pkg__price">{packages.priceLabel}</p>
+              <p className="pkg__price">
+                <span className="pkg__price-now">{item.price}</span>
+                <span className="pkg__price-was">
+                  <span className="visually-hidden">przecena z </span>
+                  <s>{item.priceBefore}</s>
+                </span>
+              </p>
               <a className="btn btn--primary pkg__cta" href="#dolacz">
                 Wybierz {item.name}
               </a>

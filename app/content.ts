@@ -175,24 +175,28 @@ export type PackageId = "silver" | "gold" | "diamond";
 
 export const packages = {
   heading: "Pakiety",
-  sub: "Zakres każdego pakietu — bez cen na stronie.",
-  /** // TODO: uzupełnij kwoty z cennika klienta (w dokumencie jest placeholder „[z cennika]”). */
-  priceLabel: "Cena na zapytanie",
+  sub: "Ceny po webinarze 1.0.",
   items: [
     {
       id: "silver" as PackageId,
       name: "Silver",
       tagline: "Cała Akademia i nagrania.",
+      price: "1 990 zł",
+      priceBefore: "2 490 zł",
     },
     {
       id: "gold" as PackageId,
       name: "Gold",
       tagline: "Akademia plus grupowa sesja pytań na żywo.",
+      price: "2 290 zł",
+      priceBefore: "2 890 zł",
     },
     {
       id: "diamond" as PackageId,
       name: "Diamond",
       tagline: "Pełny pakiet: sesja strategiczna i konsultacja indywidualna.",
+      price: "3 290 zł",
+      priceBefore: "3 990 zł",
     },
   ],
   features: [
@@ -253,6 +257,7 @@ export const payment = {
     accountRaw: "97114020040000320286305174",
     titleTemplate: "Akademia 2027 – [pakiet] – imię i nazwisko",
   },
+  prices: "Kwoty pakietów: Silver 1 990 zł · Gold 2 290 zł · Diamond 3 290 zł",
   notes: [
     "Dla wszystkich uczestników: 5% rabatu na urządzenie z oferty Aesthetic Consulting, czyli nawet 4 450 zł.",
     "Dołączasz później? Nagrania wcześniejszych części Akademii dostaniesz w pakiecie.",
