@@ -101,6 +101,10 @@ html:root{--p-bg:#fff;--p-surface:#eaf4f0;--p-ink:#1f2b27;--p-muted:#56635e;--p-
   line-height: 1.5;
   color: var(--p-muted);
 }
+/* dwa wiersze na opis, żeby listy cech startowały w tej samej linii we wszystkich kartach */
+@media (min-width: 1024px) {
+  .pkg__tagline { min-height: 3em; }
+}
 .pkg__list {
   list-style: none;
   margin: var(--s-5) 0 var(--s-5);
@@ -126,7 +130,7 @@ html:root{--p-bg:#fff;--p-surface:#eaf4f0;--p-ink:#1f2b27;--p-muted:#56635e;--p-
   display: flex;
   align-items: baseline;
   gap: var(--s-3);
-  margin: 0 0 var(--s-4);
+  margin: 0;
 }
 .pkg__price-now {
   font: 500 var(--t-h3)/1.2 var(--font-display);
@@ -139,7 +143,17 @@ html:root{--p-bg:#fff;--p-surface:#eaf4f0;--p-ink:#1f2b27;--p-muted:#56635e;--p-
   color: var(--p-muted);
   font-variant-numeric: tabular-nums;
 }
-.pkg__cta { margin-top: auto; align-self: flex-start; }
+/* cena + przycisk trzymają się dołu karty, więc odstępy są takie same
+   niezależnie od tego, jak długa jest lista cech */
+.pkg__foot {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-4);
+  padding-top: var(--s-5);
+}
+.pkg__cta { align-self: flex-start; }
 .pkg__note {
   margin: var(--s-5) 0 0;
   font-size: var(--t-small);
