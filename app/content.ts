@@ -159,7 +159,7 @@ export const speakers = {
     },
     {
       name: "Magdalena Ziółkowska-Jakubowska",
-      role: "Kosmetolog i magister pielęgniarstwa",
+      role: "Kosmetolog i pielęgniarka",
       text: "Od ponad 10 lat związana z branżą beauty, praktyk laseroterapii i szkoleniowiec technologii laserowych. Łączy wiedzę medyczną z kosmetologiczną, dzięki czemu tłumaczy działanie laserów i zasady bezpiecznej pracy jasno i praktycznie.",
       image: {
         src: "/media/magdalena-ziolkowska.jpg",
