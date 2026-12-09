@@ -14,31 +14,21 @@ export function Packages() {
             <article className="card pkg" key={item.id}>
               <h3 className="pkg__name">{item.name}</h3>
               <p className="pkg__tagline">{item.tagline}</p>
+              {/* każda karta pokazuje tylko to, co zawiera — same ptaszki, bez myślników */}
               <ul className="pkg__list">
-                {packages.features.map((feature) => {
-                  const included = feature.value[item.id];
-                  return (
-                    <li
-                      className="pkg__row"
-                      data-on={included ? "true" : "false"}
-                      key={feature.label}
-                    >
+                {packages.features
+                  .filter((feature) => feature.value[item.id])
+                  .map((feature) => (
+                    <li className="pkg__row" data-on="true" key={feature.label}>
                       <span className="pkg__mark" aria-hidden="true">
-                        {included ? (
-                          <Icon name="check" size={14} strokeWidth={2.2} />
-                        ) : (
-                          "–"
-                        )}
+                        <Icon name="check" size={14} strokeWidth={2.2} />
                       </span>
                       <span>
-                        <span className="visually-hidden">
-                          {included ? "W pakiecie: " : "Nie ma w pakiecie: "}
-                        </span>
+                        <span className="visually-hidden">W pakiecie: </span>
                         {feature.label}
                       </span>
                     </li>
-                  );
-                })}
+                  ))}
               </ul>
               <div className="pkg__foot">
                 <p className="pkg__price">
