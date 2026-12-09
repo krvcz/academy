@@ -175,7 +175,6 @@ export type PackageId = "silver" | "gold" | "diamond";
 
 export const packages = {
   heading: "Pakiety",
-  sub: "Ceny po webinarze 1.0.",
   items: [
     {
       id: "silver" as PackageId,

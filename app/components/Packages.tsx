@@ -7,7 +7,6 @@ export function Packages() {
       <div className="wrap">
         <div className="section-head">
           <h2 id="packages-h">{packages.heading}</h2>
-          <p>{packages.sub}</p>
         </div>
         <div className="pkg-grid">
           {packages.items.map((item) => (
